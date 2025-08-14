@@ -1,0 +1,30 @@
+# pubspec.yaml
+
+name: weather_app_flutter
+description: "A weather application to fulfill assignment requirements."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1               # Untuk melakukan panggilan API ke OpenWeatherMap
+  geolocator: ^12.0.0        # Untuk mendapatkan lokasi perangkat saat ini
+  geocoding: ^2.2.1
+  intl: ^0.19.0              # Untuk memformat tanggal dan waktu
+  cupertino_icons: ^1.0.8    # Ikon untuk iOS
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
